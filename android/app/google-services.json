@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "630334639347",
+    "project_id": "billygsa119a",
+    "storage_bucket": "billygsa119a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630334639347:android:b7c83af5e03b99eb36fb86",
+        "android_client_info": {
+          "package_name": "com.example.billy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCV8hgqoc3YHXT_zAjE0-b_8owgzp1n_mg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
